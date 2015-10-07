@@ -1,0 +1,14 @@
+# Introduction #
+This page holds all of the links to parts ordered and used throughout the Hive project. Budget was $200.  
+Current parts total is $173.51, leaving $26.49 left for use.  
+
+## Initial Parts ##
+[Arduino Sensor Kit]() was used to getsome sensors and Uno R3s. -- $$ -- x 2
+[Nordic RF Transceivers](http://www.amazon.com/gp/product/B00E594ZX0?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00) used to send data to each unit (comes with 2 transceivers). -- $6.48
+[Addicore Wireless Kit](http://www.amazon.com/gp/product/B00QOJACOA?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00) Kit of the Nordic transceivers for easier start up. -- $11.75  
+[Adafruit TTL Camera](http://www.adafruit.com/products/397) Camera module for one unit. -- $35.95
+## Secondary Parts ##
+* None
+
+## Future Parts ##
+* None
