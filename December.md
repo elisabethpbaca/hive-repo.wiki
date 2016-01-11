@@ -1,0 +1,1 @@
+Need new wires for arduino to transceiver. Transceiver == useless without them
