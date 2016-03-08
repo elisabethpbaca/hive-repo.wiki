@@ -1,0 +1,1 @@
+Got a main code with all of the sensors code compiled in one. 
