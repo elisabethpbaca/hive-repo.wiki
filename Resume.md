@@ -1,0 +1,1 @@
+[Resume](https://github.com/elisabethpbaca/hive-repo/blob/master/Napier_Emma_Resume.docx)
