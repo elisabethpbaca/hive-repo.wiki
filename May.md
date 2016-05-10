@@ -2,9 +2,11 @@ Plan for the sensors and bots:
 
 Scream A = white = water+light+soil
 
-Scream B = red = LCD screen+sound+acellormeter 
+Scream B = red = eyes+joystick 
 
-Queen = blue 
+Queen = blue +lcd screen
 
 
-finished final project powerpoint. 
+finish final project powerpoint. 
+meeting may 22 for final touchups 
+finishing code and display software. 
